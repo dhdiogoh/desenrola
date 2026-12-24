@@ -109,8 +109,8 @@ Menu: nomes dos times, desfazer, corrigir posição e vez, nova partida (com con
 - [x] 1. Projeto: Vite, React, TypeScript, `qrcode`, fontes. Dev: Vitest, `jsqr`, `pngjs`. Playwright já está instalado no ambiente. Em `vite.config.ts`, exponha `VERCEL_PROJECT_PRODUCTION_URL` por `define`.
 - [x] 2. `src/jogo/`: tabuleiro, código, endereço, regras e loja, com testes. Commit e push.
 - [x] 3. As 80 cartas e o teste delas. Commit e push.
-- [ ] 4. Telas da partida funcionando de ponta a ponta, ainda simples. Celular. Commit e push.
-- [ ] 5. Visual completo, animações e sons. Commit e push.
+- [x] 4. Telas da partida funcionando de ponta a ponta, ainda simples. Celular. Commit e push.
+- [x] 5. Visual completo, animações e sons. Commit e push.
 - [ ] 6. Testes abaixo, correções e push.
 - [ ] 7. Ajuste o README e passe ao Diogo o passo a passo da Vercel.
 

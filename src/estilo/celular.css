@@ -1,0 +1,22 @@
+.celular {
+  min-height: 100%; display: flex; flex-direction: column; gap: 16px; padding: 20px 16px 24px; text-align: center;
+  background: radial-gradient(circle at 50% 0, var(--verde-claro), var(--noite));
+  user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+}
+.celular header { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.letra-grande {
+  font-family: var(--titulo); font-size: 56px; width: 96px; height: 96px; border-radius: 24px; display: grid; place-items: center;
+  background: var(--vermelho); box-shadow: 0 6px 0 #0008;
+}
+.celular h1 { font-size: 24px; }
+.dica { flex: 1; display: grid; place-items: center; font-size: 20px; }
+.palavras { flex: 1; list-style: none; display: flex; flex-direction: column; justify-content: center; gap: 8px; }
+.palavras li { display: flex; align-items: center; gap: 12px; background: #ffffff14; border-radius: 14px; padding: 8px 12px; font-size: 19px; text-align: left; }
+.palavras b { width: 28px; flex: none; text-align: center; color: var(--dourado); }
+.palavras li.sorteada { background: var(--neve); color: var(--verde); font-family: var(--titulo); font-size: 30px; padding: 16px 12px; }
+.palavras li.sorteada b { color: var(--vermelho); }
+.ver {
+  border: 0; border-radius: 26px; padding: 34px 20px; font-size: 24px; font-weight: 800; background: var(--dourado); color: #2b1c02;
+  box-shadow: 0 8px 0 #0008; touch-action: none; user-select: none; -webkit-user-select: none;
+}
+.ver:active { transform: translateY(5px); box-shadow: 0 3px 0 #0008; }

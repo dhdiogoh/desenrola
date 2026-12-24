@@ -81,7 +81,7 @@ export const Tabuleiro = memo(function Tabuleiro() {
       {[[420, 280], [760, 280], [1100, 280], [590, 530], [930, 530], [1270, 530], [420, 780], [760, 780], [1100, 780]].map(([x, y]) => (
         <Casa key={`${x}-${y}`} x={x} y={y} />
       ))}
-      {[[90, 285], [240, 272], [590, 280], [930, 276], [330, 530], [760, 535], [1100, 530], [90, 775], [240, 780], [590, 775], [930, 778]].map(([x, y], i) => (
+      {[[240, 272], [590, 280], [930, 276], [330, 530], [760, 535], [1100, 530], [90, 775], [240, 780], [590, 775], [930, 778]].map(([x, y], i) => (
         <Pinheiro key={i} x={x} y={y} e={i % 3 ? 0.9 : 1.1} />
       ))}
       {[[80, 1005], [330, 1012], [1100, 1012], [1345, 1000]].map(([x, y]) => (
@@ -102,7 +102,12 @@ export const Tabuleiro = memo(function Tabuleiro() {
             <rect x="-54" y="-54" width="108" height="100" rx="22" fill={cor} />
             <rect x="-46" y="-48" width="92" height="84" rx="17" fill="none" stroke="#fff" strokeOpacity=".45" strokeWidth="3" />
             {ponta ? (
-              <text y="6" textAnchor="middle" className="casa-num" fill="#fff">{i ? 'FIM' : 'INÍCIO'}</text>
+              i ? (
+                <text y="6" textAnchor="middle" className="casa-num" fill="#fff">FIM</text>
+              ) : (
+                // os peões ficam em cima do início: o nome vai embaixo da casa
+                <text y="88" textAnchor="middle" className="casa-num" fill="#fff">INÍCIO</text>
+              )
             ) : t === 'N' ? (
               <text y="10" textAnchor="middle" className="casa-num" fill="#0E2A20">{i}</text>
             ) : t === 'T' ? (
