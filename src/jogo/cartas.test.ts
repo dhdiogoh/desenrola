@@ -6,11 +6,11 @@ const normal = (p: string) =>
   p.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim().replace(/^(o|a|os|as|um|uma)\s+/, '')
 
 describe('cartas', () => {
-  it('80 cartas com 6 palavras de até 4 palavras cada', () => {
+  it('80 cartas com 6 palavras de até 5 palavras cada', () => {
     expect(CARTAS).toHaveLength(TOTAL_CARTAS)
     for (const [i, c] of CARTAS.entries()) {
       expect(c, `carta ${i}`).toHaveLength(6)
-      for (const p of c) expect(p.trim() === p && p.length > 0 && p.split(' ').length <= 4, p).toBe(true)
+      for (const p of c) expect(p.trim() === p && p.length > 0 && p.split(' ').length <= 5, p).toBe(true)
     }
   })
   it('480 palavras sem repetir', () => {

@@ -1,86 +1,86 @@
 // Ordem das letras: P | O | A | D | L | M
 // Depois do deploy, NÃO mude a ordem: o código do QR usa o índice.
 const LINHAS = `
-Papai Noel|Sino|Embrulhar um presente|Saudade|Amigo secreto|Panetone
-Rena|Pisca-pisca|Montar a árvore|Esperança|Ceia de Natal|Boneco de neve
-Presépio|Guirlanda|Acender uma vela|Gratidão|Coral de Natal|Peru assado
-Anjo|Chaminé|Descer pela chaminé|Generosidade|Cartinha para o Noel|Rabanada
-Três Reis Magos|Saco de presentes|Pendurar a meia|União|Auto de Natal|Estrela-guia
-Pastor de ovelhas|Trenó|Cantar uma música|Milagre|Foto em família|Manjedoura
-Belém do Pará|Castiçal|Fazer um brinde|Ansiedade|Contagem regressiva|Farofa
-Duende|Bola de enfeite|Abraçar alguém|Paciência|Decorar a casa|Uva-passa
-Onça-pintada|Guarda-chuva|Escovar os dentes|Fofoca|Pular corda|Arco-íris
-Boto-cor-de-rosa|Panela de pressão|Varrer o chão|Preguiça matinal|Carimbó|Açaí
-Capivara|Ventilador|Pescar|Engarrafamento|Boi-bumbá|Vulcão
-Tucano|Rede de dormir|Lavar a louça|Apagão|Festa junina|Tacacá
-Girafa|Escada|Dirigir|Dieta|Esconde-esconde|Coqueiro
-Elefante|Tesoura|Cortar o cabelo|Promoção|Amarelinha|Pão de queijo
-Pinguim|Relógio|Tomar banho|Senha esquecida|Queimada|Foguete
-Jacaré|Chinelo|Amarrar o sapato|Sonho|Piquenique|Brigadeiro
-Macaco|Liquidificador|Pintar a parede|Silêncio|Cinema|Castelo de areia
-Leão|Óculos|Espirrar|Memória|Videogame|Pipoca
-Tartaruga|Mochila|Andar de bicicleta|Segredo|Praia|Cachoeira
-Cristo Redentor|Chave|Subir na árvore|Gravidade|Acampamento|Sorvete
-Polvo|Travesseiro|Roncar|Vergonha|Dominó|Lua cheia
-Coruja|Escova de cabelo|Fritar um ovo|Inveja|Xadrez|Abacaxi
-Canguru|Ferro de passar|Plantar uma flor|Inflação|Boliche|Ponte
-Sapo|Vassoura|Digitar no celular|Astronauta|Karaokê|Cacto
-Zebra|Controle remoto|Bocejar|Democracia|Bambolê|Farol
-Camelo|Lanterna|Nadar de costas|Arqueólogo|Surfe|Igreja
-Borboleta|Martelo|Costurar um botão|Eco|Vôlei|Melancia
-Formiga|Binóculo|Escalar uma montanha|Sombra|Quebra-cabeça|Ilha deserta
-Dentista|Garfo|Fazer cócegas|Fuso horário|Patinação|Submarino
-Bombeiro|Guarda-roupa|Trocar uma fralda|Orgulho|Circo|Moinho de vento
-Palhaço|Geladeira|Assoprar velas|Liberdade|Jogo de argolas|Balão
-Cozinheiro|Fogão|Amassar o pão|Intuição|Corrida de saco|Cogumelo
-Sereia|Espelho|Passar maquiagem|Déjà vu|Cabo de guerra|Pirâmide
-Pirata|Âncora|Remar um barco|Meteorologia|Parque de diversões|Tesouro escondido
-Bailarina|Sapatilha|Dar uma cambalhota|Sonâmbulo|Frevo|Bolha de sabão
-Carteiro|Envelope|Tocar a campainha|Burocracia|Passeio de barco|Vaga-lume
-Rio Amazonas|Canoa|Atravessar a rua|Reflexo|Pingue-pongue|Sanduíche
-Padeiro|Forno|Lamber um picolé|Nostalgia|Bingo|Robô
-Minhoca|Regador|Regar o jardim|Economia|Jardinagem|Dragão
-Fazendeiro|Balde|Ordenhar uma vaca|Honestidade|Cavalgada|Espantalho
-Professor|Lápis|Apontar o lápis|Imaginação|Desenho animado|Dinossauro
-Médico|Termômetro|Tossir|Alergia|Caminhada|Ambulância
-Mágico|Cartola|Desaparecer|Ilusão de ótica|Teatro|Coelho
-Jardineiro|Carrinho de mão|Cavar um buraco|Fotossíntese|Rapel|Caracol
-Goleiro|Luva|Defender um pênalti|Torcida organizada|Futebol de botão|Troféu
-Mergulhador|Máscara de mergulho|Prender a respiração|Pressa|Stand up paddle|Cavalo-marinho
-Motorista de ônibus|Volante|Frear de repente|Trabalho em equipe|Excursão|Semáforo
-Cantor de ópera|Microfone|Aplaudir de pé|Timidez|Show de talentos|Violino
-Astrônomo|Telescópio|Contar estrelas|Infinito|Planetário|Cometa
-Manicure|Lixa de unha|Pintar as unhas|Vaidade|Spa|Joaninha
-Noiva|Aliança|Jogar o buquê|Compromisso|Festa de casamento|Bolo de três andares
-Bebê|Chupeta|Engatinhar|Inocência|Caixa de areia|Mamadeira
-Vovó|Agulha de tricô|Fazer crochê|Sabedoria|Álbum de fotos|Cadeira de balanço
-Ratinho|Ratoeira|Roer queijo|Desconfiança|Teatro de fantoches|Queijo coalho
-Mosquito|Raquete elétrica|Coçar as costas|Insônia|Noite de pijama|Repelente
-Arara-azul|Poleiro|Bater as asas|Extinção|Observar pássaros|Floresta
-Vaqueiro|Berrante|Laçar um boi|Seca no sertão|Vaquejada|Mandacaru
-Jangadeiro|Jangada|Puxar a rede|Maré baixa|Passeio de buggy|Água de coco
-Feirante|Carrinho de feira|Pechinchar|Troco errado|Conversa na calçada|Caldo de cana
-Ribeirinho|Paneiro|Subir no açaizeiro|Chuva das duas|Banho de igarapé|Maniçoba
-Sorveteiro|Casquinha|Derreter|Calor de rachar|Guerra de água|Cupuaçu
-Garçom|Bandeja|Equilibrar pratos|Gorjeta|Rodízio de pizza|Lasanha
-Lixeiro|Caçamba|Reciclar garrafas|Poluição|Mutirão|Planeta Terra
-Pintor famoso|Cavalete|Desenhar um retrato|Abstrato|Museu|Moldura
-Camaleão|Pincel|Se camuflar|Disfarce|Caça ao tesouro|Mapa antigo
-Porco-espinho|Alfinete|Encher uma bexiga|Arrepio|Festa de aniversário|Língua de sogra
-Cegonha|Berço|Ninar um bebê|Responsabilidade|Chá de bebê|Ursinho de pelúcia
-Flamingo|Boia|Ficar num pé só|Equilíbrio|Piscina|Protetor solar
-Morcego|Capacete|Plantar bananeira|Radar|Trilha na mata|Caverna
-Beija-flor|Peneira|Coar um café|Metamorfose|Café da tarde|Tapioca
-Cachorro|Coleira|Passear com o pet|Lealdade|Banho de chuva|Osso
-Gato|Novelo de lã|Ronronar|Curiosidade|Pintura de rosto|Aquário
-Baleia|Mangueira|Esguichar água|Profundidade|Cruzeiro|Iceberg
-Abelha|Colher de pau|Mexer a panela|Colmeia|Fogueira de São João|Mel
-Galo|Despertador|Acordar atrasado|Pontualidade|Alvorada|Cuscuz
-Papagaio|Telefone antigo|Imitar uma voz|Sotaque|Trava-língua|Pirulito
-Pato|Capa de chuva|Pular na poça|Enchente|Patinete|Galocha
-Urso-polar|Cachecol|Tremer de frio|Aquecimento global|Descer de tirolesa|Chocolate quente
-Burrinho|Carroça|Empacar no caminho|Teimosia|Passeio de trenzinho|Cenoura
-Porteiro|Interfone|Abrir a porta|Hospitalidade|Churrasco|Tapete de entrada
+Neymar|Pau de selfie|Trocar o pneu|Pagar mico|Titanic|Arca de Noé
+Silvio Santos|Desentupidor|Fugir de um cachorro|Dor de cotovelo|O Rei Leão|Pastel de feira
+Michael Jackson|Cadeira de praia|Tirar selfie|Fila do banco|Homem-Aranha|Davi e Golias
+Chaves|Secador de cabelo|Passar trote|Ressaca|Avenida Brasil|Galinha Pintadinha
+Torre Eiffel|Guarda-chuva|Escovar os dentes|Saudade|Frozen|Churrasco
+Xuxa|Panela de pressão|Andar de salto alto|Climão|Toy Story|Selfie no elevador
+Pelé|Controle remoto|Trocar fralda|Vergonha alheia|Shrek|Cristo Redentor
+Faustão|Chinelo|Matar uma barata|Puxa-saco|Harry Potter|Feijoada
+Ronaldinho Gaúcho|Ventilador|Chorar cortando cebola|Mão de vaca|Procurando Nemo|Carro de som
+Anitta|Liquidificador|Dançar forró|Pão-duro|Chiquititas|Moisés no mar Vermelho
+Ivete Sangalo|Escada rolante|Passar roupa|Fofoca|Tropa de Elite|Pipoca de micro-ondas
+Roberto Carlos|Espelho|Fazer a barba|Engarrafamento|O Auto da Compadecida|Açaí
+Mr. Bean|Vassoura|Dirigir na lama|Boleto atrasado|Os Trapalhões|Flanelinha
+Charlie Chaplin|Rede de dormir|Pescar|Segunda-feira|Jurassic Park|Vendedor de picolé
+Elvis Presley|Óculos escuros|Depilar a perna|Olho gordo|Star Wars|Bicho-preguiça
+Ayrton Senna|Capacete|Trocar uma lâmpada|Amor à primeira vista|Velozes e Furiosos|Cafuné
+Gugu|Máquina de lavar|Lavar o cachorro|Cara de pau|A Bela e a Fera|Ovo frito
+Ana Maria Braga|Fogão|Virar uma panqueca|Dar um bolo|Branca de Neve|Louro José
+Luciano Huck|Geladeira|Assaltar a geladeira|Ficar de vela|Cinderela|Caldeirão
+Rodrigo Faro|Peruca|Desfilar na passarela|Sem noção|Aladdin|Lâmpada mágica
+Whindersson Nunes|Celular descarregado|Gravar um vídeo|Influenciador|Os Vingadores|Meme
+Gisele Bündchen|Batom|Passar maquiagem|TPM|Barbie|Salão de beleza
+Zeca Pagodinho|Churrasqueira|Abrir uma garrafa|Ressaca de festa|Homem de Ferro|Pagode
+Tiririca|Urna eletrônica|Votar|Promessa de político|Batman|Palanque
+Albert Einstein|Lousa|Colar na prova|Vestibular|Superman|Recuperação na escola
+Monalisa|Pincel|Posar para uma foto|Perrengue|Madagascar|Estátua viva
+Papa Francisco|Sino|Rezar de joelhos|Fé|A Era do Gelo|Casamento na roça
+Mickey Mouse|Ratoeira|Subir na cadeira|Medo de escuro|Tom e Jerry|Queijo coalho
+Bob Esponja|Esponja de louça|Lavar a louça|Preguiça|Peppa Pig|Abacaxi
+Scooby-Doo|Lanterna|Andar na ponta do pé|Susto|Ghostbusters|Casa mal-assombrada
+Pikachu|Tomada|Levar um choque|Falta de energia|Pokémon|Vela acesa
+Mônica|Coelho de pelúcia|Girar e arremessar|Dentuça|Turma da Mônica|Melancia
+Cebolinha|Guarda-roupa|Se esconder|Língua presa|Os Incríveis|Plano infalível
+Saci-Pererê|Cachimbo|Pular num pé só|Redemoinho|Sítio do Picapau Amarelo|Assombração
+Curupira|Bússola|Andar de costas|Pegadinha|Castelo Rá-Tim-Bum|Boto
+Iemanjá|Barco a remo|Pular sete ondas|Superstição|Moana|Sereia
+Tarzan|Corda|Bater no peito|Selva de pedra|King Kong|Banana
+Zorro|Espada|Andar a cavalo|Justiça|Piratas do Caribe|Tapa-olho
+Robin Hood|Arco e flecha|Mirar num alvo|Imposto de renda|Malhação|Academia
+Sherlock Holmes|Lupa|Procurar as chaves|Desconfiança|Missão Impossível|Impressão digital
+Freddie Mercury|Microfone|Cantar no chuveiro|Desafinado|Grease|Banda de rock
+Beyoncé|Salto alto|Fazer coreografia|Diva|High School Musical|Fone de ouvido
+Messi|Chuteira|Fazer um gol|Impedimento|Esqueceram de Mim|Cartão vermelho
+Usain Bolt|Cronômetro|Correr do ônibus|Atraso|Forrest Gump|Ponto de ônibus
+Gusttavo Lima|Violão|Fazer serenata|Sofrência|Dois Filhos de Francisco|Modão
+Joelma|Bota de cano alto|Bater o cabelo|Tecnobrega|Kung Fu Panda|Círio de Nazaré
+Dona Florinda|Rolinho de cabelo|Dar um tapa|Barraco|Rebelde|Bolo de chocolate
+Seu Madruga|Balde|Pintar a parede|Aluguel atrasado|Carrossel|Sanduíche de presunto
+Capitão Nascimento|Apito|Fazer flexão|Pressão no trabalho|Cidade de Deus|Quartel
+Carmen Miranda|Cesta de frutas|Sambar|Gingado|Rio|Escola de samba
+Santos Dumont|Avião de papel|Decolar|Turbulência|E.T.|Disco voador
+Princesa Isabel|Coroa|Assinar um documento|Liberdade|Encantada|Carruagem
+Dom Pedro|Capa|Levantar a espada|Independência|Coração Valente|Grito do Ipiranga
+Papai Noel|Chaminé|Embrulhar um presente|Amigo da onça|O Grinch|Panetone
+Jesus Cristo|Cruz|Andar sobre as águas|Milagre|O Príncipe do Egito|Santa ceia
+Sansão|Tesoura|Cortar o cabelo|Força de vontade|Hércules|Haltere
+Noé|Martelo|Construir uma casa|Dilúvio|Vida de Inseto|Pomba branca
+Adão e Eva|Maçã|Morder uma fruta|Arrependimento|A Origem|Cobra
+Jonas|Âncora|Nadar|Desobediência|Free Willy|Baleia
+Capivara|Boia|Boiar na piscina|Paz e amor|Avatar|Parque aquático
+Galvão Bueno|Televisão|Narrar um jogo|Haja coração|Creed|Pênalti
+Chacrinha|Buzina|Tocar campainha|Barulho|Os Simpsons|Sofá
+Jô Soares|Caneca|Entrevistar alguém|Insônia|Matrix|Gravata borboleta
+Fátima Bernardes|Jornal|Apresentar o telejornal|Fake news|Jumanji|Jogo de tabuleiro
+Marilyn Monroe|Vestido rodado|Mandar beijo|Charme|Dirty Dancing|Ventania
+Drácula|Alho|Morder o pescoço|Pesadelo|Crepúsculo|Morcego
+Frankenstein|Parafuso|Andar como zumbi|Gambiarra|Monstros S.A.|Choque de realidade
+Mulher-Maravilha|Bracelete|Rodopiar|Girl power|Lilo e Stitch|Laço
+Pinóquio|Serrote|Contar uma mentira|Nariz empinado|Gato de Botas|Boneco de madeira
+Peter Pan|Gancho|Voar|Não querer crescer|Up: Altas Aventuras|Balões
+Chapeuzinho Vermelho|Cesta de piquenique|Colher flores|Falar com estranhos|Os Três Porquinhos|Lobo mau
+Rapunzel|Pente|Fazer uma trança|Dia de cabelo ruim|Enrolados|Torre do castelo
+Rainha Elizabeth|Xícara de chá|Acenar para o povo|Etiqueta|The Voice|Cadeira giratória
+Paulo Gustavo|Telefone fixo|Dar bronca no filho|Coração de mãe|Minha Mãe é uma Peça|Bobes
+Lázaro Ramos|Claquete|Atuar numa cena|Plateia vazia|Ó Paí, Ó|Carnaval
+Renato Aragão|Carrinho de supermercado|Escorregar na casca|Trapalhada|Big Brother Brasil|Paredão
+Didi Mocó|Escada|Levar um tombo|Desastrado|A Praça é Nossa|Banco da praça
+Sonic|Tênis|Amarrar o cadarço|Pressa|Super Mario|Cogumelo
+Godzilla|Capa de chuva|Pisar em uma poça|Destruição|Transformers|Caminhão de lixo
+Sandy e Junior|Fita cassete|Cantar em dupla|Nostalgia|Carga Pesada|Vamos pular
 `
 
 export const CARTAS: string[][] = LINHAS.trim().split('\n').map((l) => l.split('|'))

@@ -59,8 +59,8 @@ Isso embaralha, não criptografa. Serve para ninguém ler a carta pelo link.
 ### Cartas
 `{ p, o, a, d, l, m }`, 80 vezes, em `src/jogo/cartas.ts`.
 - **p** pessoa, lugar ou animal. **o** objeto. **a** ação, com verbo. **d** difícil: conceito, expressão ou profissão rara, mas possível de desenhar. **l** lazer: esporte, brincadeira, festa, música, passeio. **m** mix de tudo.
-- Palavra ou expressão de até 4 palavras, que dê para desenhar ou fazer em mímica. Nada adulto, violento, ofensivo ou de marca.
-- Misture Brasil (comida, bichos, festas, Norte e Nordeste) e coisas universais. De 50 a 70 palavras de Natal, espalhadas nas 6 letras.
+- Palavra ou expressão de até 5 palavras, que dê para desenhar ou fazer em mímica. Nada adulto, violento, ofensivo ou de marca.
+- Misture Brasil (comida, bichos, festas, Norte e Nordeste) e coisas universais. Pedido do Diogo: filmes, desenhos, novelas e famosos; quase nada de Natal nas cartas.
 - Escreva em blocos de 20 cartas e rode o teste a cada bloco. O teste ignora acento, maiúscula e artigo inicial ao procurar repetição. Releia também à procura de quase repetidas ("pescar" e "pescaria").
 
 ### Estado salvo
