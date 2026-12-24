@@ -10,19 +10,19 @@ Xuxa|Panela de pressão|Rebolar|Climão|Toy Story|Selfie no elevador
 Pelé|Controle remoto|Ninar|Vergonha alheia|Shrek|Cristo Redentor
 Dentista|Chinelo|Desmaiar|Puxa-saco|Harry Potter|Feijoada
 Nariz|Ventilador|Chorar cortando cebola|Mão de vaca|Procurando Nemo|Carro de som
-Anitta|Liquidificador|Dançar forró|Pão-duro|Chiquititas|Moisés no mar Vermelho
+Elefante|Liquidificador|Dançar forró|Pão-duro|Chiquititas|Moisés no mar Vermelho
 Bombeiro|Escada rolante|Varrer|Fofoca|Tropa de Elite|Pipoca de micro-ondas
-Roberto Carlos|Espelho|Espirrar|Engarrafamento|O Auto da Compadecida|Açaí
+Macaco|Espelho|Espirrar|Engarrafamento|O Auto da Compadecida|Açaí
 Mr. Bean|Vassoura|Dirigir na lama|Boleto atrasado|Os Trapalhões|Flanelinha
 Bigode|Rede de dormir|Pescar|Segunda-feira|Jurassic Park|Vendedor de picolé
 Prefeito|Óculos escuros|Roncar|Olho gordo|Star Wars|Bicho-preguiça
 Ayrton Senna|Capacete|Surfar|Amor à primeira vista|Velozes e Furiosos|Cafuné
 Poodle|Máquina de lavar|Patinar|Cara de pau|A Bela e a Fera|Ovo frito
-Ana Maria Braga|Fogão|Bocejar|Dar um bolo|Branca de Neve|Louro José
-Luciano Huck|Geladeira|Assaltar a geladeira|Ficar de vela|Cinderela|Caldeirão
+Jacaré|Fogão|Bocejar|Dar um bolo|Branca de Neve|Louro José
+Pinguim|Geladeira|Assaltar a geladeira|Ficar de vela|Cinderela|Caldeirão
 Cotovelo|Peruca|Desfilar na passarela|Sem noção|Aladdin|Lâmpada mágica
-Whindersson Nunes|Celular descarregado|Assobiar|Influenciador|Os Vingadores|Meme
-Gisele Bündchen|Batom|Dormir|TPM|Barbie|Salão de beleza
+Canguru|Celular descarregado|Assobiar|Influenciador|Os Vingadores|Meme
+Urubu|Batom|Dormir|TPM|Barbie|Salão de beleza
 Garçom|Churrasqueira|Soluçar|Ressaca de festa|Homem de Ferro|Pagode
 Senador|Urna eletrônica|Votar|Promessa de político|Batman|Palanque
 Albert Einstein|Lousa|Remar|Vestibular|Superman|Recuperação na escola
@@ -41,30 +41,30 @@ Tarzan|Corda|Bater no peito|Selva de pedra|King Kong|Banana
 Pastor|Espada|Andar a cavalo|Justiça|Piratas do Caribe|Tapa-olho
 Joelho|Arco e flecha|Escalar|Imposto de renda|Malhação|Academia
 Sherlock Holmes|Lupa|Cochichar|Desconfiança|Missão Impossível|Impressão digital
-Freddie Mercury|Microfone|Cantar no chuveiro|Desafinado|Grease|Banda de rock
-Beyoncé|Salto alto|Fazer coreografia|Diva|High School Musical|Fone de ouvido
+Sapo|Microfone|Cantar no chuveiro|Desafinado|Grease|Banda de rock
+Pavão|Salto alto|Fazer coreografia|Diva|High School Musical|Fone de ouvido
 Messi|Chuteira|Fazer um gol|Impedimento|Esqueceram de Mim|Cartão vermelho
 Girafa|Cronômetro|Correr do ônibus|Atraso|Forrest Gump|Ponto de ônibus
 Umbigo|Violão|Fazer serenata|Sofrência|Dois Filhos de Francisco|Modão
-Joelma|Bota de cano alto|Bater o cabelo|Tecnobrega|Kung Fu Panda|Aparelhagem
-Dona Florinda|Rolinho de cabelo|Dar um tapa|Barraco|Rebelde|Bolo de chocolate
+Caranguejo|Bota de cano alto|Bater o cabelo|Tecnobrega|Kung Fu Panda|Aparelhagem
+Galinha|Rolinho de cabelo|Dar um tapa|Barraco|Rebelde|Bolo de chocolate
 Seu Madruga|Balde|Pedalar|Aluguel atrasado|Carrossel|Sanduíche de presunto
 Capitão Nascimento|Apito|Marchar|Pressão no trabalho|Cidade de Deus|Quartel
 Cozinheiro|Cesta de frutas|Sambar|Gingado|Rio|Escola de samba
 Piloto|Avião de papel|Decolar|Turbulência|E.T.|Disco voador
-Princesa Isabel|Coroa|Tricotar|Liberdade|Encantada|Carruagem
+Onça-pintada|Coroa|Tricotar|Liberdade|Encantada|Carruagem
 Imperador|Capa|Levantar a espada|Independência|Coração Valente|Grito do Ipiranga
 Papai Noel|Chaminé|Embrulhar um presente|Amigo da onça|O Grinch|Panetone
 Jesus Cristo|Cruz|Andar sobre as águas|Milagre|O Príncipe do Egito|Santa ceia
 Careca|Tesoura|Cortar o cabelo|Força de vontade|Hércules|Haltere
 Noé|Martelo|Cavar|Dilúvio|Vida de Inseto|Pomba branca
-Adão e Eva|Maçã|Mastigar|Arrependimento|A Origem|Cobra
+Tartaruga|Maçã|Mastigar|Arrependimento|A Origem|Cobra
 Tubarão-martelo|Âncora|Nadar|Desobediência|Free Willy|Baleia
 Capivara|Boia|Mergulhar|Paz e amor|Avatar|Parque aquático
 Galvão Bueno|Televisão|Gritar|Haja coração|Creed|Pênalti
 Sobrancelha|Buzina|Tocar campainha|Barulho|Os Simpsons|Sofá
-Jô Soares|Caneca|Hipnotizar|Insônia|Matrix|Gravata borboleta
-Fátima Bernardes|Jornal|Apresentar o telejornal|Fake news|Jumanji|Jogo de tabuleiro
+Coruja|Caneca|Hipnotizar|Insônia|Matrix|Gravata borboleta
+Arara|Jornal|Apresentar o telejornal|Fake news|Jumanji|Jogo de tabuleiro
 Miss|Vestido rodado|Cozinhar|Charme|Dirty Dancing|Ventania
 Drácula|Alho|Morder o pescoço|Pesadelo|Crepúsculo|Morcego
 Cirurgião|Parafuso|Andar como zumbi|Gambiarra|Monstros S.A.|Choque de realidade
@@ -74,7 +74,7 @@ Peter Pan|Gancho|Voar|Não querer crescer|Up: Altas Aventuras|Balões
 Chapeuzinho Vermelho|Cesta de piquenique|Colher flores|Falar com estranhos|Os Três Porquinhos|Lobo mau
 Rapunzel|Pente|Fazer uma trança|Dia de cabelo ruim|Enrolados|Torre do castelo
 Rainha|Xícara de chá|Acenar para o povo|Etiqueta|The Voice|Cadeira giratória
-Paulo Gustavo|Telefone fixo|Dar bronca no filho|Coração de mãe|Minha Mãe é uma Peça|Bobes
+Polvo|Telefone fixo|Dar bronca no filho|Coração de mãe|Minha Mãe é uma Peça|Bobes
 Mercado Ver-o-Peso|Claquete|Atuar numa cena|Plateia vazia|Ó Paí, Ó|Carnaval
 Juiz de futebol|Carrinho de supermercado|Escorregar na casca|Trapalhada|Big Brother Brasil|Paredão
 Barriga|Escada|Levar um tombo|Desastrado|A Praça é Nossa|Banco da praça
