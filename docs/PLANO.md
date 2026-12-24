@@ -111,23 +111,23 @@ Menu: nomes dos times, desfazer, corrigir posição e vez, nova partida (com con
 - [x] 3. As 80 cartas e o teste delas. Commit e push.
 - [x] 4. Telas da partida funcionando de ponta a ponta, ainda simples. Celular. Commit e push.
 - [x] 5. Visual completo, animações e sons. Commit e push.
-- [ ] 6. Testes abaixo, correções e push.
-- [ ] 7. Ajuste o README e passe ao Diogo o passo a passo da Vercel.
+- [x] 6. Testes abaixo, correções e push.
+- [x] 7. Ajuste o README e passe ao Diogo o passo a passo da Vercel.
 
 ## Testes
 **Vitest**: ida e volta do código; 80 cartas, 480 palavras sem repetir; 40 casas; quem anda em cada tipo de casa; vitória ao passar do fim; ação repetida ignorada; desfazer não devolve carta; endereço recusa localhost, 127.x, 10.x, 172.16-31.x, 192.168.x e `.local`.
 
 **Playwright** (`e2e/partida.mjs`, build com `VITE_PUBLIC_URL=https://desenrola.example`; adiante o relógio com `page.clock`, não espere 60s de verdade):
-- [ ] Partida inteira até a vitória
-- [ ] Os 3 tipos de casa, usando "corrigir posição" para chegar neles
-- [ ] Recarregar em cada fase: mesma rodada, carta, número e letra; tempo volta pausado
-- [ ] Trocar carta: outro QR, mesmo número e letra, carta anterior gasta
-- [ ] Ler o QR de um print com `jsqr`, conferir o domínio e abrir a rota em outro contexto de navegador, com perfil de celular. A palavra bate com a do resultado
-- [ ] Segurar mostra as palavras, soltar tira do DOM
-- [ ] A palavra não está no DOM da tela principal de **carta** até **tempoEsgotado**
-- [ ] Clique duplo em jogar, trocar, iniciar e julgar conta uma vez só
-- [ ] Desfazer, corrigir, pausar, nova partida mantendo cartas usadas, zerar e fim das cartas
-- [ ] Prints em 1920x1080 e no celular. Olhe os prints e corrija corte, sobreposição e texto pequeno
+- [x] Partida inteira até a vitória
+- [x] Os 3 tipos de casa, usando "corrigir posição" para chegar neles
+- [x] Recarregar em cada fase: mesma rodada, carta, número e letra; tempo volta pausado
+- [x] Trocar carta: outro QR, mesmo número e letra, carta anterior gasta
+- [x] Ler o QR de um print com `jsqr`, conferir o domínio e abrir a rota em outro contexto de navegador, com perfil de celular. A palavra bate com a do resultado
+- [x] Segurar mostra as palavras, soltar tira do DOM
+- [x] A palavra não está no DOM da tela principal de **carta** até **tempoEsgotado**
+- [x] Clique duplo em jogar, trocar, iniciar e julgar conta uma vez só
+- [x] Desfazer, corrigir, pausar, nova partida mantendo cartas usadas, zerar e fim das cartas
+- [x] Prints em 1920x1080 e no celular. Olhe os prints e corrija corte, sobreposição e texto pequeno
 
 O QR em celular de verdade só dá para testar depois do deploy. Diga isso ao Diogo, não marque como testado.
 
