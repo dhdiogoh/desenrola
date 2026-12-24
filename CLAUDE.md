@@ -1,4 +1,4 @@
-# Traço & Gesto
+# Desenrola
 
 Jogo de tabuleiro digital de mímica e desenho, 2 times, tema noite de Natal. Roda no computador ligado na TV; o celular só mostra a carta pelo QR. Vite + React + TypeScript, sem banco, sem login, deploy na Vercel.
 
@@ -32,7 +32,7 @@ Se o npm der `ENOTFOUND registry.npmjs.org` na sessão em nuvem, rode com `NO_PR
 - O tabuleiro estático fica em camada própria. Não anime nada que use `feTurbulence`: isso trava a TV.
 
 ## Identidade
-- O nome é "Traço & Gesto". Não use nome, logo, arte, layout ou cartas de jogo existente, inclusive na URL da Vercel.
+- O nome é "Desenrola". Não use nome, logo, arte, layout ou cartas de jogo existente, inclusive na URL da Vercel.
 - Cores em variáveis CSS (`src/estilo/tema.css`). Tipo de casa e time nunca dependem só da cor: sempre têm ícone ou nome.
 - Texto na TV: mínimo de 28px no palco de 1920x1080.
 

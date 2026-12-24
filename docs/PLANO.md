@@ -1,4 +1,4 @@
-# Plano: Traço & Gesto
+# Plano: Desenrola
 
 ## Decisões
 | Tema | Decisão | Motivo |
@@ -64,8 +64,8 @@ Isso embaralha, não criptografa. Serve para ninguém ler a carta pelo link.
 - Escreva em blocos de 20 cartas e rode o teste a cada bloco. O teste ignora acento, maiúscula e artigo inicial ao procurar repetição. Releia também à procura de quase repetidas ("pescar" e "pescaria").
 
 ### Estado salvo
-- `tg:partida:v1`: times (nome, posição), vez, fase, rodada, histórico (últimas 10 jogadas).
-- `tg:cartas-usadas:v1`: índices das cartas gastas. Separado de propósito: nova partida não toca nele.
+- `desenrola:partida:v1`: times (nome, posição), vez, fase, rodada, histórico (últimas 10 jogadas).
+- `desenrola:cartas-usadas:v1`: índices das cartas gastas. Separado de propósito: nova partida não toca nele.
 - Leitura e escrita com `try/catch`. JSON inválido volta para a tela inicial sem quebrar.
 
 Rodada: `rodadaId, time, tipo, dado, letra, cartaId, sal, restanteMs`. `time` e `tipo` ficam congelados quando a rodada começa.
@@ -117,7 +117,7 @@ Menu: nomes dos times, desfazer, corrigir posição e vez, nova partida (com con
 ## Testes
 **Vitest**: ida e volta do código; 80 cartas, 480 palavras sem repetir; 40 casas; quem anda em cada tipo de casa; vitória ao passar do fim; ação repetida ignorada; desfazer não devolve carta; endereço recusa localhost, 127.x, 10.x, 172.16-31.x, 192.168.x e `.local`.
 
-**Playwright** (`e2e/partida.mjs`, build com `VITE_PUBLIC_URL=https://traco-e-gesto.example`; adiante o relógio com `page.clock`, não espere 60s de verdade):
+**Playwright** (`e2e/partida.mjs`, build com `VITE_PUBLIC_URL=https://desenrola.example`; adiante o relógio com `page.clock`, não espere 60s de verdade):
 - [ ] Partida inteira até a vitória
 - [ ] Os 3 tipos de casa, usando "corrigir posição" para chegar neles
 - [ ] Recarregar em cada fase: mesma rodada, carta, número e letra; tempo volta pausado
@@ -133,8 +133,8 @@ O QR em celular de verdade só dá para testar depois do deploy. Diga isso ao Di
 
 ## Vercel
 1. Com o ok do Diogo, leve a branch para a `main`. A Vercel publica a `main` como produção.
-2. Em vercel.com: Add New > Project > importe `dhdiogoh/imagem-e-acao`.
-3. **Troque o nome do projeto para `traco-e-gesto`.** O nome do repositório é o de um jogo que já existe e iria para a URL.
+2. Em vercel.com: Add New > Project > importe `dhdiogoh/desenrola`.
+3. Confira se o nome do projeto ficou `desenrola`. Se já estiver em uso, a Vercel muda a URL: use o domínio que ela mostrar.
 4. Framework: Vite. Deixe o resto no padrão e clique em Deploy.
 5. Abra o domínio de produção, não o link de preview. Se o jogo avisar que falta endereço, crie `VITE_PUBLIC_URL` com o domínio e faça Redeploy.
 6. Antes da família chegar: escaneie um QR com o celular no 4G e teste o som na TV.
