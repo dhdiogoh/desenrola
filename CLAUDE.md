@@ -13,7 +13,7 @@ O plano de execução, com as etapas e os testes, está em `docs/PLANO.md`. Siga
 - `npm test`: Vitest (regras, cartas, código do QR)
 - `npm run e2e`: Playwright em `e2e/partida.mjs`, contra o `preview`
 
-Se o npm der `ENOTFOUND registry.npmjs.org` na sessão em nuvem, rode com `npm_config_noproxy=localhost npm install`. O acesso está liberado, mas precisa passar pelo proxy.
+Se o npm der `ENOTFOUND registry.npmjs.org` na sessão em nuvem, rode com `NO_PROXY=localhost no_proxy=localhost npm_config_noproxy=localhost npm install` (as três variáveis são necessárias). O acesso está liberado, mas precisa passar pelo proxy.
 
 ## Regras que não podem quebrar
 1. **A tela principal nunca mostra a palavra antes do fim da rodada.** Nem no DOM, em `title`, `aria-label` ou `console`. Só `CartaCelular` e a fase `resultado` leem o texto das cartas.
